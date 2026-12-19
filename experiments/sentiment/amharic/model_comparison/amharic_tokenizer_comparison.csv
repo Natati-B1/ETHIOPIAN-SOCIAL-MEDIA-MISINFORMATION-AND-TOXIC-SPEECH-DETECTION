@@ -1,0 +1,3 @@
+language,tokenizer,target_vocabulary_size,actual_vocabulary_size,validation_samples,average_tokens_per_text,median_tokens_per_text,tokens_per_character,unknown_token_rate_percent,round_trip_accuracy_percent,exact_matches,mismatches,recommended
+amharic,BPE,16000,16000,1497,25.0,24.0,0.3556,0.0,100.0,1497,0,Yes
+amharic,WordPiece_WhitespaceSplit,16000,16000,1497,24.00066800267201,23.0,0.3413519547764951,0.04174900498204,74.08149632598531,1109,388,No
