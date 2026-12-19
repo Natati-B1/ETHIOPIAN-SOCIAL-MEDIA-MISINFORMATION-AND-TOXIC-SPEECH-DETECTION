@@ -1,0 +1,2 @@
+language,train_rows,validation_rows,accuracy,macro_f1,weighted_f1
+amharic,5984,1497,0.5651302605210421,0.5424639913566209,0.5636403831321424

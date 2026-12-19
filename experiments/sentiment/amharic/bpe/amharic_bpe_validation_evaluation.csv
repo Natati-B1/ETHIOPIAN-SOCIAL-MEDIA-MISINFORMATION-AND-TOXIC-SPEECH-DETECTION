@@ -1,0 +1,4 @@
+language,vocab_size,validation_samples,average_tokens_per_text,median_tokens_per_text,tokens_per_character,unknown_token_rate
+amharic,8000,1497,27.699,26.0,0.3939,0.0
+amharic,12000,1497,26.006,25.0,0.3699,0.0
+amharic,16000,1497,25.0,24.0,0.3556,0.0

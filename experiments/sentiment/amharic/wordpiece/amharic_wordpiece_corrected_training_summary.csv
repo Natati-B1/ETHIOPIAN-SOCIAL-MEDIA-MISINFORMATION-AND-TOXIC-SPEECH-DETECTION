@@ -1,0 +1,4 @@
+language,requested_vocab_size,actual_vocab_size,path
+amharic,8000,8000,/content/drive/MyDrive/GROUP_03_NLP_PROJECT/stage3_wordpiece_whitespace_split_outputs/amharic/wordpiece_vocab_8000.json
+amharic,12000,12000,/content/drive/MyDrive/GROUP_03_NLP_PROJECT/stage3_wordpiece_whitespace_split_outputs/amharic/wordpiece_vocab_12000.json
+amharic,16000,16000,/content/drive/MyDrive/GROUP_03_NLP_PROJECT/stage3_wordpiece_whitespace_split_outputs/amharic/wordpiece_vocab_16000.json
