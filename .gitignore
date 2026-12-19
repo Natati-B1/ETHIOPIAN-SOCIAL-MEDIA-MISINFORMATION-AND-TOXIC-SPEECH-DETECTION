@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local Amharic sentiment data (do not commit tweet-containing files)
+data/raw/sentiment/amharic/*.csv
+data/raw/sentiment/amharic/*.tsv
+data/processed/sentiment/amharic/*.csv
+data/processed/sentiment/amharic/*.tsv
+
+# Local tokenizer vocabulary files (license clarification pending)
+experiments/sentiment/amharic/bpe/**/*.json
+experiments/sentiment/amharic/wordpiece/**/*.json
+
+# Local tokenized outputs; keep aggregate model-comparison metrics
+experiments/sentiment/amharic/**/*.csv
+!experiments/sentiment/amharic/model_comparison/
+!experiments/sentiment/amharic/model_comparison/*.csv
