@@ -1,0 +1,2 @@
+language,tokenizer,target_vocabulary_size,actual_vocabulary_size,validation_samples,average_tokens_per_text,median_tokens_per_text,tokens_per_character,unknown_token_count,texts_with_unknown,total_tokens,unknown_token_rate,exact_matches,mismatches,round_trip_accuracy_percent
+amharic,WordPiece_WhitespaceSplit,16000,16000,1497,24.00066800267201,23.0,0.3413519547764951,15,14,35929,0.0004174900498204,1109,388,74.08149632598531

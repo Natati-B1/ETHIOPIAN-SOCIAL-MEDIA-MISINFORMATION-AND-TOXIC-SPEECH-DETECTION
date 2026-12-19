@@ -1,0 +1,4 @@
+actual_class,predicted_negative,predicted_neutral,predicted_positive
+actual_negative,168,192,28
+actual_neutral,172,497,107
+actual_positive,30,122,181

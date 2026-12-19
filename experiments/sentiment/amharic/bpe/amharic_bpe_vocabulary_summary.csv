@@ -1,0 +1,4 @@
+language,requested_vocab_size,actual_vocab_size,tokenizer_path
+amharic,8000,8000,/content/drive/MyDrive/GROUP_03_NLP_PROJECT/stage3_bpe_tokenizer_outputs/amharic/bpe_vocab_8000.json
+amharic,12000,12000,/content/drive/MyDrive/GROUP_03_NLP_PROJECT/stage3_bpe_tokenizer_outputs/amharic/bpe_vocab_12000.json
+amharic,16000,16000,/content/drive/MyDrive/GROUP_03_NLP_PROJECT/stage3_bpe_tokenizer_outputs/amharic/bpe_vocab_16000.json
