@@ -1,0 +1,9 @@
+﻿Metric,BPE,WordPiece
+Validation posts,1639,1639
+Average tokens,192.58999389871872,187.73947528981085
+Median tokens,140.0,135.0
+Tokens per character,0.33895001787875306,0.3304133159664244
+Unknown token rate (%),0.0,0.02144911522399701
+Exact reconstruction (%),100.0,79.37766931055522
+Exact matches,1639/1639,1301/1639
+Total tokens,315655,307705
