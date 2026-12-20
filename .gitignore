@@ -237,3 +237,34 @@ experiments/sentiment/amharic/wordpiece/**/*.json
 experiments/sentiment/amharic/**/*.csv
 !experiments/sentiment/amharic/model_comparison/
 !experiments/sentiment/amharic/model_comparison/*.csv
+
+# Hate speech datasets - keep local until licensing and privacy checks are complete
+data/interim/hate_speech/**/*.csv
+data/interim/hate_speech/*.csv
+data/processed/hate_speech/**/*.csv
+data/processed/hate_speech/*.csv
+
+# Hate speech tokenized social media content
+experiments/hate_speech/afaan_oromoo/Tokenized_CSV_Datasets/**/*.csv
+experiments/hate_speech/afaan_oromoo/Tokenized_CSV_Datasets/*.csv
+experiments/hate_speech/amharic/Tokenized_Datasets/**/*.csv
+experiments/hate_speech/amharic/Tokenized_Datasets/*.csv
+
+# Amharic tokenizer artifacts - license clarification pending
+experiments/hate_speech/amharic/BPE_Tokenizer/
+experiments/hate_speech/amharic/bpe_vocabulary_comparison.csv
+
+# Message-level quality reports - do not publish individual social media text
+reports/hate_speech/quality_checks/afaan_oromoo/afaan_oromoo_conflicting_labels.csv
+reports/hate_speech/quality_checks/afaan_oromoo/afaan_oromoo_conflicting_records.csv
+reports/hate_speech/quality_checks/afaan_oromoo/afaan_oromoo_consistent_duplicates.csv
+
+# Amharic quality reports - license clarification pending
+reports/hate_speech/quality_checks/amharic/
+reports/hate_speech/quality_checks/amharic_final_quality_statistics.csv
+
+# Combined-language report - contains Amharic-derived statistics
+reports/hate_speech/quality_checks/data_quality_summary.csv
+
+# Local processed Afaan Oromoo hate speech datasets
+data/processed/hate_speech/afaan_oromoo_hateSpeech/
