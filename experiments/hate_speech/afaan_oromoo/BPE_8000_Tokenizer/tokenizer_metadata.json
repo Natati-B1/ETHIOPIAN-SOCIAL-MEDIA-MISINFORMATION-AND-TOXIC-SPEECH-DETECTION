@@ -1,0 +1,54 @@
+{
+    "language": "Afaan Oromoo",
+    "task": "Hate speech detection",
+    "tokenizer": "Byte-Level BPE",
+    "library": "Hugging Face tokenizers",
+    "vocabulary_target": 8000,
+    "vocabulary_actual": 8000,
+    "minimum_frequency": 2,
+    "normalizer": "None",
+    "pre_tokenizer": "ByteLevel(add_prefix_space=False)",
+    "decoder": "ByteLevel",
+    "special_tokens": [
+        "[PAD]",
+        "[UNK]",
+        "[BOS]",
+        "[EOS]",
+        "[MASK]",
+        "[PHONE_NUMBER]",
+        "[USERNAME]"
+    ],
+    "training_messages": 14735,
+    "validation_messages": 1842,
+    "test_messages": 1842,
+    "tokenizer_trained_on_training_split_only": true,
+    "evaluation": [
+        {
+            "split": "train",
+            "messages": 14735,
+            "mean_tokens_per_message": 31.839,
+            "median_tokens_per_message": 24,
+            "total_tokens": 469155,
+            "unknown_rate_%": 0.0,
+            "exact_reconstruction_%": 100.0
+        },
+        {
+            "split": "validation",
+            "messages": 1842,
+            "mean_tokens_per_message": 32.945,
+            "median_tokens_per_message": 26,
+            "total_tokens": 60684,
+            "unknown_rate_%": 0.0,
+            "exact_reconstruction_%": 100.0
+        },
+        {
+            "split": "test",
+            "messages": 1842,
+            "mean_tokens_per_message": 32.672,
+            "median_tokens_per_message": 25,
+            "total_tokens": 60182,
+            "unknown_rate_%": 0.0,
+            "exact_reconstruction_%": 100.0
+        }
+    ]
+}
