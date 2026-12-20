@@ -1,0 +1,46 @@
+
+STAGE 3: CUSTOM BPE TOKENIZATION
+Dataset: Afaan Oromoo Sentiment Analysis
+
+Input:
+- Stage 2 Qubee-normalized datasets.
+- Text column: qubee_normalized_text.
+- Training data used for tokenizer training only.
+
+Method:
+- Hugging Face tokenizers library.
+- Custom Byte Pair Encoding (BPE).
+- ByteLevel pre-tokenizer and decoder.
+- Minimum frequency: 2.
+- Special tokens: [PAD], [UNK], [CLS], [SEP], [MASK].
+
+Vocabulary sizes:
+- 8,000: actual 8,000.
+- 12,000: actual 12,000.
+- 16,000: actual 13,217.
+
+Tokenization:
+- Train: 7,895 records.
+- Validation: 964 records.
+- Test: 969 records.
+- Nine tokenized CSV datasets saved.
+
+Evaluation:
+- Unknown token rate: 0% across all splits.
+- 12,000 vocabulary average tokens:
+  Train: 13.68
+  Validation: 14.55
+  Test: 14.77
+
+Maximum sequence lengths with 12,000 vocabulary:
+- Train: 1,226.
+- Validation: 189.
+- Test: 287.
+
+Recommended initial model maximum sequence length: 256.
+Long comments are retained in the datasets.
+
+Conclusion:
+Custom BPE tokenization using Qubee-normalized text is complete.
+All tokenizer files, tokenized datasets, and evaluation reports
+are saved in this directory.
