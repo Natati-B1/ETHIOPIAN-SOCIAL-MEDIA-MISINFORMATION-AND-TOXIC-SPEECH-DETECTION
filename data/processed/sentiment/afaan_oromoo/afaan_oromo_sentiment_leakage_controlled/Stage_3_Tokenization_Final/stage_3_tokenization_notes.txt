@@ -1,0 +1,45 @@
+
+STAGE 3: TOKENIZATION
+Dataset: Afaan Oromoo Sentiment Analysis
+
+1. Tokenization method
+- Custom Byte Pair Encoding (BPE).
+- Implemented using Hugging Face tokenizers.
+- ByteLevel pre-tokenizer and decoder.
+- Tokenizers trained using normalized training text only.
+- Minimum token frequency: 2.
+
+2. Vocabulary sizes
+- Target vocabulary sizes: 8,000, 12,000, and 16,000.
+- Actual vocabulary sizes: 8,000, 12,000, and 13,217.
+- The 16,000 target resulted in 13,217 tokens because the
+  available training corpus did not provide enough distinct merges.
+
+3. Dataset preparation
+- Tokenized train, validation, and test splits separately.
+- Used Stage 2 normalized_text.
+- Preserved original dataset columns.
+- Added tokens and input_ids columns.
+- Saved nine tokenized CSV files.
+
+4. Evaluation
+- All three tokenizers produced zero unknown tokens across
+  train, validation, and test.
+- Larger vocabularies reduced average tokens per comment.
+- The 12,000 vocabulary is a practical candidate for model training.
+
+5. Sequence length analysis
+Using the 12,000 vocabulary tokenizer:
+- Train comments longer than 256 tokens: 5 (0.06%).
+- Validation comments longer than 256 tokens: 0 (0.00%).
+- Test comments longer than 256 tokens: 1 (0.10%).
+- Recommended initial model maximum sequence length: 256.
+
+6. Data preservation
+- No comments were removed because of their length.
+- Original dataset files were preserved.
+- Longer comments may be truncated during model input preparation.
+
+Conclusion:
+Stage 3 custom BPE tokenization is complete. The tokenized
+datasets and evaluation report are saved in this directory.
