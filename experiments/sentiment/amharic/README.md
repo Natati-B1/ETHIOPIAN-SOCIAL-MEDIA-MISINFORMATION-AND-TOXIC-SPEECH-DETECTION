@@ -9,7 +9,7 @@ development and evaluation artifacts.
 - `bpe/` — Byte-Level BPE vocabulary summaries, validation evaluation, and tokenizer vocabularies.
 - `wordpiece/initial/` — initial WordPiece vocabularies.
 - `wordpiece/whitespace_split/` — corrected WordPiece vocabularies trained using whitespace-pretokenized input.
-- `model_comparison/` — aggregate tokenizer comparison and round-trip evaluation results.
+- `model_comparison/` — aggregate tokenizer comparison, round-trip evaluation, and pretrained tokenizer comparison results.
 
 ## Vocabulary targets
 
@@ -25,8 +25,9 @@ tokenizer directories.
 ## Evaluation notes
 
 - Tokenizers were fitted using training data.
-- Validation data was used for the validation metrics reported here.
-- The test split was not used for tokenizer fitting or model selection.
+- Validation data was used for validation comparisons and interpretation.
+- Train, validation, and test splits were evaluated descriptively for tokenizer coverage and efficiency.
+- The test split was not used for tokenizer fitting or tokenizer selection; its results are descriptive only.
 - Round-trip reconstruction measures text preservation; it does not by itself
   measure linguistic segmentation quality.
 - The initial WordPiece and whitespace-split WordPiece artifacts are kept
