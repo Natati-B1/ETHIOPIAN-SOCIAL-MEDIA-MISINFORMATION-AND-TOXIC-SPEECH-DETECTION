@@ -1,0 +1,34 @@
+
+STAGE 2: AFAAN OROMOO QUBEE NORMALIZATION
+
+Purpose:
+Apply conservative Qubee-compatible character normalization
+while preserving meaningful Afaan Oromoo orthographic distinctions.
+
+Operations:
+1. Unicode NFC normalization.
+2. Standardization of backtick (`) to apostrophe (').
+3. Preservation of Qubee doubled vowels:
+   aa, ee, ii, oo, uu.
+4. Preservation of important letter combinations:
+   ch, dh, ny, ph, sh.
+5. Preservation of original apostrophes and meaningful characters.
+6. No automatic spelling correction or removal of unfamiliar characters.
+
+Results:
+- Training: 7,895 records; 2 comments changed.
+- Validation: 964 records; 0 comments changed.
+- Test: 969 records; 1 comment changed.
+- Total: 9,828 records.
+
+Limitations:
+This is conservative character-level Qubee normalization.
+It does not perform comprehensive Afaan Oromoo lexical,
+spelling, or orthographic correction.
+
+Data preservation:
+Original datasets and previous normalized datasets were retained.
+Separate Qubee-normalized datasets were created.
+
+Conclusion:
+Conservative Qubee character normalization completed.
