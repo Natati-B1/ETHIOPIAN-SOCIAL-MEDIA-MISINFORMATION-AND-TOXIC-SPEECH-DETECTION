@@ -1,4 +1,0 @@
-Split,Records,Missing_text,Empty_text,Remaining_URLs,Remaining_HTML,Repeated_whitespace,Leading_trailing_whitespace,Sentiment_classes
-train,7895,0,0,0,0,0,0,"Negative, Neutral, Positive"
-validation,964,0,0,0,0,0,0,"Negative, Neutral, Positive"
-test,969,0,0,0,0,0,0,"Negative, Neutral, Positive"
