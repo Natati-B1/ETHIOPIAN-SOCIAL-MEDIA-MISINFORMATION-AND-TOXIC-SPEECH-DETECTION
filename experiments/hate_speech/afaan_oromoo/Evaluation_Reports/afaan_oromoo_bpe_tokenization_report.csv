@@ -1,0 +1,4 @@
+split,messages,mean_tokens_per_message,median_tokens_per_message,total_tokens,unknown_rate_%,exact_reconstruction_%
+train,14735,31.839,24,469155,0.0,100.0
+validation,1842,32.945,26,60684,0.0,100.0
+test,1842,32.672,25,60182,0.0,100.0

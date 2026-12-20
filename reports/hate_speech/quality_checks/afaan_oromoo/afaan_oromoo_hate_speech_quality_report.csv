@@ -1,0 +1,8 @@
+Metric,Value
+Total records,20000
+Unique texts,19183
+Exact duplicate rows,54
+Repeated text groups,814
+Conflicting text groups,763
+Consistent repeated text groups,51
+Missing values,0
