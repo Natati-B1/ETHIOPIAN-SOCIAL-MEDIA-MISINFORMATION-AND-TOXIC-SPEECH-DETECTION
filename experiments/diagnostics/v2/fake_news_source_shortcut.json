@@ -1,0 +1,127 @@
+{
+  "dataset": "fake_news_amharic",
+  "marker_rate_by_class_in_training": {
+    "Fake": 0.1581,
+    "Real": 0.6681
+  },
+  "rule_marker_means_real": {
+    "rows": 1227,
+    "accuracy": 0.7742,
+    "macro_f1": 0.7733,
+    "weighted_f1": 0.7728,
+    "per_class": {
+      "Fake": {
+        "precision": 0.7223,
+        "recall": 0.867,
+        "f1": 0.7881,
+        "support": 594
+      },
+      "Real": {
+        "precision": 0.8463,
+        "recall": 0.6872,
+        "f1": 0.7585,
+        "support": 633
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Fake",
+        "Real"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          515,
+          79
+        ],
+        [
+          198,
+          435
+        ]
+      ]
+    },
+    "macro_f1_95ci": [
+      0.7507,
+      0.7955
+    ]
+  },
+  "linear_svm_normal": {
+    "rows": 1227,
+    "accuracy": 0.9707,
+    "macro_f1": 0.9706,
+    "weighted_f1": 0.9707,
+    "per_class": {
+      "Fake": {
+        "precision": 0.965,
+        "recall": 0.9747,
+        "f1": 0.9698,
+        "support": 594
+      },
+      "Real": {
+        "precision": 0.9761,
+        "recall": 0.9668,
+        "f1": 0.9714,
+        "support": 633
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Fake",
+        "Real"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          579,
+          15
+        ],
+        [
+          21,
+          612
+        ]
+      ]
+    },
+    "macro_f1_95ci": [
+      0.9608,
+      0.9796
+    ]
+  },
+  "linear_svm_markers_removed": {
+    "rows": 1227,
+    "accuracy": 0.9674,
+    "macro_f1": 0.9674,
+    "weighted_f1": 0.9674,
+    "per_class": {
+      "Fake": {
+        "precision": 0.9632,
+        "recall": 0.9697,
+        "f1": 0.9664,
+        "support": 594
+      },
+      "Real": {
+        "precision": 0.9714,
+        "recall": 0.9652,
+        "f1": 0.9683,
+        "support": 633
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Fake",
+        "Real"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          576,
+          18
+        ],
+        [
+          22,
+          611
+        ]
+      ]
+    },
+    "macro_f1_95ci": [
+      0.9575,
+      0.9772
+    ]
+  }
+}

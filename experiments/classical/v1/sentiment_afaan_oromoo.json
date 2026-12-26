@@ -1,0 +1,389 @@
+{
+  "dataset": "sentiment_afaan_oromoo",
+  "run_id": "v1",
+  "status": "trained and evaluated",
+  "finished_utc": "2026-12-24T12:28:18+00:00",
+  "seed": 42,
+  "source": "AfriSenti, masakhane/afrisenti (orm), revision eb42667d",
+  "license": "Card metadata says CC BY-NC-SA 2.0; card text says CC BY 4.0. The stricter non-commercial terms are followed.",
+  "rows": {
+    "train": 11760,
+    "validation": 157,
+    "test": 2096
+  },
+  "features": 66373,
+  "environment": {
+    "python": "3.13.5",
+    "scikit_learn": "1.10.0",
+    "device": "cpu"
+  },
+  "selected_by_validation": "linear_svm",
+  "majority_class_test": {
+    "accuracy": 0.2204,
+    "macro_f1": 0.1204
+  },
+  "models": {
+    "logistic_regression": {
+      "selected_C": 10.0,
+      "validation_macro_f1_by_C": {
+        "0.1": 0.1992,
+        "0.3": 0.1991,
+        "1.0": 0.1952,
+        "3.0": 0.1683,
+        "10.0": 0.202
+      },
+      "search_seconds": 22.0,
+      "validation": {
+        "rows": 157,
+        "accuracy": 0.3567,
+        "macro_f1": 0.202,
+        "weighted_f1": 0.2359,
+        "per_class": {
+          "Negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 26
+          },
+          "Neutral": {
+            "precision": 0.3562,
+            "recall": 0.8814,
+            "f1": 0.5073,
+            "support": 59
+          },
+          "Positive": {
+            "precision": 0.4444,
+            "recall": 0.0556,
+            "f1": 0.0988,
+            "support": 72
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative",
+            "Neutral",
+            "Positive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              0,
+              26,
+              0
+            ],
+            [
+              2,
+              52,
+              5
+            ],
+            [
+              0,
+              68,
+              4
+            ]
+          ]
+        }
+      },
+      "test": {
+        "rows": 2096,
+        "accuracy": 0.4184,
+        "macro_f1": 0.2244,
+        "weighted_f1": 0.2729,
+        "per_class": {
+          "Negative": {
+            "precision": 0.1818,
+            "recall": 0.0055,
+            "f1": 0.0106,
+            "support": 733
+          },
+          "Neutral": {
+            "precision": 0.4263,
+            "recall": 0.9467,
+            "f1": 0.5879,
+            "support": 901
+          },
+          "Positive": {
+            "precision": 0.274,
+            "recall": 0.0433,
+            "f1": 0.0748,
+            "support": 462
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative",
+            "Neutral",
+            "Positive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              4,
+              709,
+              20
+            ],
+            [
+              15,
+              853,
+              33
+            ],
+            [
+              3,
+              439,
+              20
+            ]
+          ]
+        }
+      },
+      "test_macro_f1_95ci": [
+        0.2112,
+        0.2378
+      ],
+      "latency": {
+        "median_ms": 2.8,
+        "p95_ms": 4.23,
+        "texts": 200
+      },
+      "test_slices": {
+        "code_switching": {
+          "code_switched": {
+            "rows": 49,
+            "accuracy": 0.3673,
+            "macro_f1": 0.338,
+            "warning": "fewer than 100 rows; treat as indicative only"
+          },
+          "single_language": {
+            "rows": 2047,
+            "accuracy": 0.4196,
+            "macro_f1": 0.2183
+          }
+        },
+        "negation_pattern": {
+          "present": {
+            "rows": 962,
+            "accuracy": 0.4335,
+            "macro_f1": 0.2344
+          },
+          "absent": {
+            "rows": 1134,
+            "accuracy": 0.4056,
+            "macro_f1": 0.2166
+          }
+        },
+        "unseen_word_rate": {
+          "0-10%": {
+            "rows": 0
+          },
+          "10-30%": {
+            "rows": 0
+          },
+          "over_30%": {
+            "rows": 2096,
+            "accuracy": 0.4184,
+            "macro_f1": 0.2244
+          }
+        },
+        "length_in_words": {
+          "up_to_16": {
+            "rows": 710,
+            "accuracy": 0.4662,
+            "macro_f1": 0.231
+          },
+          "up_to_31": {
+            "rows": 730,
+            "accuracy": 0.3959,
+            "macro_f1": 0.2207
+          },
+          "over_31": {
+            "rows": 656,
+            "accuracy": 0.3918,
+            "macro_f1": 0.219
+          }
+        },
+        "mean_unseen_word_rate": {
+          "correct": 0.9011,
+          "wrong": 0.9013
+        }
+      }
+    },
+    "linear_svm": {
+      "selected_C": 10.0,
+      "validation_macro_f1_by_C": {
+        "0.1": 0.1706,
+        "0.3": 0.1867,
+        "1.0": 0.2101,
+        "3.0": 0.2346,
+        "10.0": 0.2434
+      },
+      "search_seconds": 25.4,
+      "validation": {
+        "rows": 157,
+        "accuracy": 0.3822,
+        "macro_f1": 0.2434,
+        "weighted_f1": 0.2924,
+        "per_class": {
+          "Negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 26
+          },
+          "Neutral": {
+            "precision": 0.3676,
+            "recall": 0.8475,
+            "f1": 0.5128,
+            "support": 59
+          },
+          "Positive": {
+            "precision": 0.5,
+            "recall": 0.1389,
+            "f1": 0.2174,
+            "support": 72
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative",
+            "Neutral",
+            "Positive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              0,
+              24,
+              2
+            ],
+            [
+              1,
+              50,
+              8
+            ],
+            [
+              0,
+              62,
+              10
+            ]
+          ]
+        }
+      },
+      "test": {
+        "rows": 2096,
+        "accuracy": 0.4046,
+        "macro_f1": 0.2342,
+        "weighted_f1": 0.2782,
+        "per_class": {
+          "Negative": {
+            "precision": 0.2424,
+            "recall": 0.0109,
+            "f1": 0.0209,
+            "support": 733
+          },
+          "Neutral": {
+            "precision": 0.4245,
+            "recall": 0.8957,
+            "f1": 0.576,
+            "support": 901
+          },
+          "Positive": {
+            "precision": 0.2037,
+            "recall": 0.0714,
+            "f1": 0.1058,
+            "support": 462
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Negative",
+            "Neutral",
+            "Positive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              8,
+              673,
+              52
+            ],
+            [
+              17,
+              807,
+              77
+            ],
+            [
+              8,
+              421,
+              33
+            ]
+          ]
+        }
+      },
+      "test_macro_f1_95ci": [
+        0.2196,
+        0.2495
+      ],
+      "latency": {
+        "median_ms": 3.15,
+        "p95_ms": 4.76,
+        "texts": 200
+      },
+      "test_slices": {
+        "code_switching": {
+          "code_switched": {
+            "rows": 49,
+            "accuracy": 0.4286,
+            "macro_f1": 0.3784,
+            "warning": "fewer than 100 rows; treat as indicative only"
+          },
+          "single_language": {
+            "rows": 2047,
+            "accuracy": 0.404,
+            "macro_f1": 0.2289
+          }
+        },
+        "negation_pattern": {
+          "present": {
+            "rows": 962,
+            "accuracy": 0.4179,
+            "macro_f1": 0.2416
+          },
+          "absent": {
+            "rows": 1134,
+            "accuracy": 0.3933,
+            "macro_f1": 0.2278
+          }
+        },
+        "unseen_word_rate": {
+          "0-10%": {
+            "rows": 0
+          },
+          "10-30%": {
+            "rows": 0
+          },
+          "over_30%": {
+            "rows": 2096,
+            "accuracy": 0.4046,
+            "macro_f1": 0.2342
+          }
+        },
+        "length_in_words": {
+          "up_to_16": {
+            "rows": 710,
+            "accuracy": 0.4437,
+            "macro_f1": 0.2405
+          },
+          "up_to_31": {
+            "rows": 730,
+            "accuracy": 0.3877,
+            "macro_f1": 0.2321
+          },
+          "over_31": {
+            "rows": 656,
+            "accuracy": 0.3811,
+            "macro_f1": 0.228
+          }
+        },
+        "mean_unseen_word_rate": {
+          "correct": 0.8986,
+          "wrong": 0.903
+        }
+      }
+    }
+  }
+}
