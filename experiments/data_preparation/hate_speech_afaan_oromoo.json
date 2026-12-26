@@ -1,0 +1,40 @@
+{
+  "dataset": "hate_speech_afaan_oromoo",
+  "source": "Sherif, Mendeley Data, DOI 10.17632/r2vwjw5rbx.1",
+  "license": "CC BY 4.0",
+  "raw_rows": 20000,
+  "dropped_empty": 3,
+  "split_method": "70/15/15 stratified, near-duplicate grouped, seed 42",
+  "dropped_label_conflicts": 1543,
+  "dropped_duplicates": 416,
+  "removed_as_leakage": {
+    "validation": 1,
+    "train": 0
+  },
+  "splits": {
+    "train": {
+      "rows": 12626,
+      "labels": {
+        "Hate": 6452,
+        "Free": 6174
+      },
+      "code_switched_rows": 71
+    },
+    "validation": {
+      "rows": 2705,
+      "labels": {
+        "Hate": 1382,
+        "Free": 1323
+      },
+      "code_switched_rows": 21
+    },
+    "test": {
+      "rows": 2706,
+      "labels": {
+        "Hate": 1383,
+        "Free": 1323
+      },
+      "code_switched_rows": 8
+    }
+  }
+}
