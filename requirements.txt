@@ -1,0 +1,13 @@
+# Runtime: data preparation, classical models, API and web interface.
+# Saved models must be loaded with the same scikit-learn version.
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+joblib==1.6.0
+openpyxl==3.1.5
+fastapi==0.168.4
+pydantic==2.14.4
+uvicorn==0.58.0
+httpx==0.29.0
+streamlit==1.69.0

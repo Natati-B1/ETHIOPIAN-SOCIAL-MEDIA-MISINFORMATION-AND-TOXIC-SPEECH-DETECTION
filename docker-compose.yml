@@ -1,0 +1,49 @@
+# docker compose up --build
+# Train the models first; they are read from ./artifacts/models.
+name: ethiopian-text-classifier
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile
+    image: ethiopian-text-classifier:local
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./artifacts/models:/app/artifacts/models:ro
+    healthcheck:
+      # Healthy only when at least one trained model is available.
+      test:
+        - CMD
+        - python
+        - -c
+        - "import json,sys,urllib.request as u; sys.exit(json.load(u.urlopen('http://127.0.0.1:8000/health'))['models_available'] == 0)"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+  frontend:
+    image: ethiopian-text-classifier:local
+    command:
+      - streamlit
+      - run
+      - app/frontend/streamlit_app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+      - --browser.gatherUsageStats=false
+    environment:
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8501/_stcore/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s

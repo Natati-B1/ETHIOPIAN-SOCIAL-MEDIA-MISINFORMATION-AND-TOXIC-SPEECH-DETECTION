@@ -1,0 +1,12 @@
+# Transformer fine-tuning, MLM adaptation and tokenizer comparison.
+# On Colab, keep the preinstalled GPU build of torch and install the rest.
+pandas
+scikit-learn
+openpyxl
+torch
+transformers==5.27.1
+accelerate==1.16.0
+tokenizers==0.23.3
+sentencepiece==0.2.3
+protobuf
+peft

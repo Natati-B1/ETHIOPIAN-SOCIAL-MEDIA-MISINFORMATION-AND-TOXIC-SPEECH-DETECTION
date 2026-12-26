@@ -1,0 +1,6 @@
+# Only the files the image needs. Data, models and notebooks never enter it.
+*
+!requirements.txt
+!src
+!app
+**/__pycache__
