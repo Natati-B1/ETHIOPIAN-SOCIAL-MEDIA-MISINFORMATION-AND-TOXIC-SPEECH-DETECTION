@@ -1,0 +1,341 @@
+{
+  "dataset": "fake_news_amharic",
+  "run_id": "v1",
+  "status": "trained and evaluated",
+  "finished_utc": "2026-12-24T12:31:42+00:00",
+  "seed": 42,
+  "source": "Hailu, M. (2024), via erKrishna26/Amharic-language-FakeNews-detection (identical file, Git blob df3db2cc)",
+  "license": "MIT in the redistributing repository; no license found from the original author.",
+  "rows": {
+    "train": 5727,
+    "validation": 1227,
+    "test": 1227
+  },
+  "features": 244571,
+  "environment": {
+    "python": "3.13.5",
+    "scikit_learn": "1.10.0",
+    "device": "cpu"
+  },
+  "selected_by_validation": "logistic_regression",
+  "majority_class_test": {
+    "accuracy": 0.5159,
+    "macro_f1": 0.3403
+  },
+  "models": {
+    "logistic_regression": {
+      "selected_C": 10.0,
+      "validation_macro_f1_by_C": {
+        "0.1": 0.956,
+        "0.3": 0.9657,
+        "1.0": 0.9682,
+        "3.0": 0.9714,
+        "10.0": 0.9731
+      },
+      "search_seconds": 4.2,
+      "validation": {
+        "rows": 1227,
+        "accuracy": 0.9731,
+        "macro_f1": 0.9731,
+        "weighted_f1": 0.9731,
+        "per_class": {
+          "Fake": {
+            "precision": 0.9746,
+            "recall": 0.9697,
+            "f1": 0.9722,
+            "support": 594
+          },
+          "Real": {
+            "precision": 0.9717,
+            "recall": 0.9763,
+            "f1": 0.974,
+            "support": 633
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Fake",
+            "Real"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              576,
+              18
+            ],
+            [
+              15,
+              618
+            ]
+          ]
+        }
+      },
+      "test": {
+        "rows": 1227,
+        "accuracy": 0.9715,
+        "macro_f1": 0.9715,
+        "weighted_f1": 0.9715,
+        "per_class": {
+          "Fake": {
+            "precision": 0.962,
+            "recall": 0.9798,
+            "f1": 0.9708,
+            "support": 594
+          },
+          "Real": {
+            "precision": 0.9807,
+            "recall": 0.9637,
+            "f1": 0.9721,
+            "support": 633
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Fake",
+            "Real"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              582,
+              12
+            ],
+            [
+              23,
+              610
+            ]
+          ]
+        }
+      },
+      "test_macro_f1_95ci": [
+        0.9616,
+        0.9796
+      ],
+      "latency": {
+        "median_ms": 3.9,
+        "p95_ms": 9.96,
+        "texts": 200
+      },
+      "test_slices": {
+        "code_switching": {
+          "code_switched": {
+            "rows": 837,
+            "accuracy": 0.9773,
+            "macro_f1": 0.9763
+          },
+          "single_language": {
+            "rows": 390,
+            "accuracy": 0.959,
+            "macro_f1": 0.9527
+          }
+        },
+        "negation_pattern": {
+          "present": {
+            "rows": 338,
+            "accuracy": 0.9645,
+            "macro_f1": 0.9579
+          },
+          "absent": {
+            "rows": 889,
+            "accuracy": 0.9741,
+            "macro_f1": 0.9732
+          }
+        },
+        "unseen_word_rate": {
+          "0-10%": {
+            "rows": 707,
+            "accuracy": 0.9731,
+            "macro_f1": 0.9686
+          },
+          "10-30%": {
+            "rows": 481,
+            "accuracy": 0.973,
+            "macro_f1": 0.9666
+          },
+          "over_30%": {
+            "rows": 39,
+            "accuracy": 0.9231,
+            "macro_f1": 0.8116,
+            "warning": "fewer than 100 rows; treat as indicative only"
+          }
+        },
+        "length_in_words": {
+          "up_to_44": {
+            "rows": 413,
+            "accuracy": 0.9613,
+            "macro_f1": 0.9495
+          },
+          "up_to_119": {
+            "rows": 407,
+            "accuracy": 0.9803,
+            "macro_f1": 0.98
+          },
+          "over_119": {
+            "rows": 407,
+            "accuracy": 0.973,
+            "macro_f1": 0.9671
+          }
+        },
+        "mean_unseen_word_rate": {
+          "correct": 0.1044,
+          "wrong": 0.139
+        }
+      }
+    },
+    "linear_svm": {
+      "selected_C": 0.3,
+      "validation_macro_f1_by_C": {
+        "0.1": 0.9698,
+        "0.3": 0.9731,
+        "1.0": 0.9714,
+        "3.0": 0.9731,
+        "10.0": 0.9731
+      },
+      "search_seconds": 12.3,
+      "validation": {
+        "rows": 1227,
+        "accuracy": 0.9731,
+        "macro_f1": 0.9731,
+        "weighted_f1": 0.9731,
+        "per_class": {
+          "Fake": {
+            "precision": 0.9746,
+            "recall": 0.9697,
+            "f1": 0.9722,
+            "support": 594
+          },
+          "Real": {
+            "precision": 0.9717,
+            "recall": 0.9763,
+            "f1": 0.974,
+            "support": 633
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Fake",
+            "Real"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              576,
+              18
+            ],
+            [
+              15,
+              618
+            ]
+          ]
+        }
+      },
+      "test": {
+        "rows": 1227,
+        "accuracy": 0.9707,
+        "macro_f1": 0.9706,
+        "weighted_f1": 0.9707,
+        "per_class": {
+          "Fake": {
+            "precision": 0.9619,
+            "recall": 0.9781,
+            "f1": 0.9699,
+            "support": 594
+          },
+          "Real": {
+            "precision": 0.9791,
+            "recall": 0.9637,
+            "f1": 0.9713,
+            "support": 633
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Fake",
+            "Real"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              581,
+              13
+            ],
+            [
+              23,
+              610
+            ]
+          ]
+        }
+      },
+      "test_macro_f1_95ci": [
+        0.9601,
+        0.9796
+      ],
+      "latency": {
+        "median_ms": 3.63,
+        "p95_ms": 9.49,
+        "texts": 200
+      },
+      "test_slices": {
+        "code_switching": {
+          "code_switched": {
+            "rows": 837,
+            "accuracy": 0.9761,
+            "macro_f1": 0.9751
+          },
+          "single_language": {
+            "rows": 390,
+            "accuracy": 0.959,
+            "macro_f1": 0.9527
+          }
+        },
+        "negation_pattern": {
+          "present": {
+            "rows": 338,
+            "accuracy": 0.9645,
+            "macro_f1": 0.9579
+          },
+          "absent": {
+            "rows": 889,
+            "accuracy": 0.973,
+            "macro_f1": 0.9721
+          }
+        },
+        "unseen_word_rate": {
+          "0-10%": {
+            "rows": 707,
+            "accuracy": 0.9745,
+            "macro_f1": 0.9702
+          },
+          "10-30%": {
+            "rows": 481,
+            "accuracy": 0.9688,
+            "macro_f1": 0.9615
+          },
+          "over_30%": {
+            "rows": 39,
+            "accuracy": 0.9231,
+            "macro_f1": 0.8116,
+            "warning": "fewer than 100 rows; treat as indicative only"
+          }
+        },
+        "length_in_words": {
+          "up_to_44": {
+            "rows": 413,
+            "accuracy": 0.9613,
+            "macro_f1": 0.9495
+          },
+          "up_to_119": {
+            "rows": 407,
+            "accuracy": 0.9803,
+            "macro_f1": 0.98
+          },
+          "over_119": {
+            "rows": 407,
+            "accuracy": 0.9705,
+            "macro_f1": 0.964
+          }
+        },
+        "mean_unseen_word_rate": {
+          "correct": 0.1044,
+          "wrong": 0.1382
+        }
+      }
+    }
+  }
+}

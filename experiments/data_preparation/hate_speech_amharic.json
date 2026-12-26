@@ -1,0 +1,43 @@
+{
+  "dataset": "hate_speech_amharic",
+  "source": "Ayele et al. (RANLP 2023), uhhlt/amharichatespeechranlp, revision af6f5d11",
+  "license": "No license stated by the authors. Local academic use only; neither the data nor the trained model is redistributed.",
+  "raw_rows": 15001,
+  "dropped_empty": 0,
+  "split_method": "official split, leakage removed from train and validation",
+  "dropped_label_conflicts": 4,
+  "dropped_duplicates": 6,
+  "removed_as_leakage": {
+    "validation": 1,
+    "train": 2
+  },
+  "splits": {
+    "train": {
+      "rows": 11988,
+      "labels": {
+        "Hate": 5278,
+        "Normal": 4471,
+        "Offensive": 2239
+      },
+      "code_switched_rows": 1781
+    },
+    "validation": {
+      "rows": 1499,
+      "labels": {
+        "Hate": 679,
+        "Normal": 541,
+        "Offensive": 279
+      },
+      "code_switched_rows": 231
+    },
+    "test": {
+      "rows": 1501,
+      "labels": {
+        "Hate": 702,
+        "Normal": 535,
+        "Offensive": 264
+      },
+      "code_switched_rows": 211
+    }
+  }
+}

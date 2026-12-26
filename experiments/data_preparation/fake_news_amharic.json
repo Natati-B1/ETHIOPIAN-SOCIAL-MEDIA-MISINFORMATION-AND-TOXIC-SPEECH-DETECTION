@@ -1,0 +1,40 @@
+{
+  "dataset": "fake_news_amharic",
+  "source": "Hailu, M. (2024), via erKrishna26/Amharic-language-FakeNews-detection (identical file, Git blob df3db2cc)",
+  "license": "MIT in the redistributing repository; no license found from the original author.",
+  "raw_rows": 8630,
+  "dropped_empty": 0,
+  "split_method": "70/15/15 stratified, near-duplicate grouped, seed 42",
+  "dropped_label_conflicts": 8,
+  "dropped_duplicates": 442,
+  "removed_as_leakage": {
+    "validation": 0,
+    "train": 0
+  },
+  "splits": {
+    "train": {
+      "rows": 5726,
+      "labels": {
+        "Fake": 2770,
+        "Real": 2956
+      },
+      "code_switched_rows": 1289
+    },
+    "validation": {
+      "rows": 1227,
+      "labels": {
+        "Fake": 594,
+        "Real": 633
+      },
+      "code_switched_rows": 291
+    },
+    "test": {
+      "rows": 1227,
+      "labels": {
+        "Fake": 594,
+        "Real": 633
+      },
+      "code_switched_rows": 264
+    }
+  }
+}

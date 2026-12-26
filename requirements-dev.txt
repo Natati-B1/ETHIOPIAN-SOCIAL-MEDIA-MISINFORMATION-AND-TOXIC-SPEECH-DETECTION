@@ -1,0 +1,5 @@
+# Tests and explainability.
+-r requirements.txt
+pytest==9.2.0
+shap==0.54.1
+lime==0.2.0.1

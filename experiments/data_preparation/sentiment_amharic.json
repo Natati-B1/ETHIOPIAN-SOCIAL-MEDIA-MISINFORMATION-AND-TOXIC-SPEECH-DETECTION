@@ -1,0 +1,43 @@
+{
+  "dataset": "sentiment_amharic",
+  "source": "AfriSenti, masakhane/afrisenti (amh), revision eb42667d",
+  "license": "Card metadata says CC BY-NC-SA 2.0; card text says CC BY 4.0. The stricter non-commercial terms are followed.",
+  "raw_rows": 9480,
+  "dropped_empty": 0,
+  "split_method": "official split, leakage removed from train and validation",
+  "dropped_label_conflicts": 10,
+  "dropped_duplicates": 13,
+  "removed_as_leakage": {
+    "validation": 0,
+    "train": 53
+  },
+  "splits": {
+    "train": {
+      "rows": 5909,
+      "labels": {
+        "Negative": 1526,
+        "Neutral": 3072,
+        "Positive": 1311
+      },
+      "code_switched_rows": 598
+    },
+    "validation": {
+      "rows": 1496,
+      "labels": {
+        "Negative": 388,
+        "Neutral": 776,
+        "Positive": 332
+      },
+      "code_switched_rows": 156
+    },
+    "test": {
+      "rows": 1999,
+      "labels": {
+        "Negative": 1337,
+        "Neutral": 224,
+        "Positive": 438
+      },
+      "code_switched_rows": 298
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "sentiment_afaan_oromoo",
+  "source": "AfriSenti, masakhane/afrisenti (orm dev and test files, re-split), revision eb42667d",
+  "license": "Card metadata says CC BY-NC-SA 2.0; card text says CC BY 4.0. The stricter non-commercial terms are followed.",
+  "raw_rows": 2492,
+  "dropped_empty": 0,
+  "split_method": "70/15/15 stratified, near-duplicate grouped, seed 42",
+  "dropped_label_conflicts": 452,
+  "dropped_duplicates": 120,
+  "removed_as_leakage": {
+    "validation": 0,
+    "train": 0
+  },
+  "splits": {
+    "train": {
+      "rows": 1344,
+      "labels": {
+        "Negative": 442,
+        "Neutral": 569,
+        "Positive": 333
+      },
+      "code_switched_rows": 34
+    },
+    "validation": {
+      "rows": 288,
+      "labels": {
+        "Negative": 93,
+        "Neutral": 123,
+        "Positive": 72
+      },
+      "code_switched_rows": 9
+    },
+    "test": {
+      "rows": 288,
+      "labels": {
+        "Negative": 93,
+        "Neutral": 123,
+        "Positive": 72
+      },
+      "code_switched_rows": 4
+    }
+  }
+}

@@ -268,3 +268,36 @@ reports/hate_speech/quality_checks/data_quality_summary.csv
 
 # Local processed Afaan Oromoo hate speech datasets
 data/processed/hate_speech/afaan_oromoo_hateSpeech/
+# Temporarily exclude research datasets until licenses and privacy are verified
+data/**
+
+# Trained models and message-level outputs stay local
+/artifacts/
+*.joblib
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Internal notes and files that must stay out of the submitted repository
+reports/PROJECT_DEFENSE_GUIDE.md
+reports/PUBLICATION_SAFETY_AUDIT.md
+reports/PUBLICATION_SAFETY_AUDIT_v2.md
+reports/PUBLICATION_SAFETY_AUDIT_v3.md
+reports/AFAAN_OROMOO_SAMPLE_TESTING_ISSUE.md
+notebooks/
+*.docx
+experiments/explainability/
+experiments/shortcut_check/
+experiments/tokenization/v1/
+src/evaluation/source_shortcut_check.py
+experiments/misinformation/amharic/bpe/
+experiments/misinformation/amharic/wordpiece/
+experiments/hate_speech/afaan_oromoo/BPE_8000_Tokenizer/*.json
+experiments/hate_speech/**/*.ipynb
+
+# Keep documentation and folder placeholders
+!data/README.md
+!data/**/
+!data/**/.gitkeep
+!data/**/README.md

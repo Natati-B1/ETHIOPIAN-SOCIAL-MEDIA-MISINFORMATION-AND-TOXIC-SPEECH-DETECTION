@@ -1,0 +1,395 @@
+{
+  "dataset": "hate_speech_amharic",
+  "run_id": "v1",
+  "status": "trained and evaluated",
+  "finished_utc": "2026-12-24T12:30:55+00:00",
+  "seed": 42,
+  "source": "Ayele et al. (RANLP 2023), uhhlt/amharichatespeechranlp, revision af6f5d11",
+  "license": "No license stated by the authors. Local academic use only; neither the data nor the trained model is redistributed.",
+  "rows": {
+    "train": 11988,
+    "validation": 1499,
+    "test": 1501
+  },
+  "features": 119238,
+  "environment": {
+    "python": "3.13.5",
+    "scikit_learn": "1.10.0",
+    "device": "cpu"
+  },
+  "selected_by_validation": "linear_svm",
+  "majority_class_test": {
+    "accuracy": 0.4677,
+    "macro_f1": 0.2124
+  },
+  "models": {
+    "logistic_regression": {
+      "selected_C": 1.0,
+      "validation_macro_f1_by_C": {
+        "0.1": 0.6738,
+        "0.3": 0.6835,
+        "1.0": 0.6902,
+        "3.0": 0.6852,
+        "10.0": 0.6805
+      },
+      "search_seconds": 113.6,
+      "validation": {
+        "rows": 1499,
+        "accuracy": 0.7091,
+        "macro_f1": 0.6902,
+        "weighted_f1": 0.711,
+        "per_class": {
+          "Hate": {
+            "precision": 0.7785,
+            "recall": 0.7452,
+            "f1": 0.7615,
+            "support": 679
+          },
+          "Normal": {
+            "precision": 0.7075,
+            "recall": 0.6932,
+            "f1": 0.7003,
+            "support": 541
+          },
+          "Offensive": {
+            "precision": 0.5705,
+            "recall": 0.6523,
+            "f1": 0.6087,
+            "support": 279
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Hate",
+            "Normal",
+            "Offensive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              506,
+              102,
+              71
+            ],
+            [
+              100,
+              375,
+              66
+            ],
+            [
+              44,
+              53,
+              182
+            ]
+          ]
+        }
+      },
+      "test": {
+        "rows": 1501,
+        "accuracy": 0.6929,
+        "macro_f1": 0.6717,
+        "weighted_f1": 0.6946,
+        "per_class": {
+          "Hate": {
+            "precision": 0.772,
+            "recall": 0.7137,
+            "f1": 0.7417,
+            "support": 702
+          },
+          "Normal": {
+            "precision": 0.6673,
+            "recall": 0.7047,
+            "f1": 0.6855,
+            "support": 535
+          },
+          "Offensive": {
+            "precision": 0.5645,
+            "recall": 0.6136,
+            "f1": 0.588,
+            "support": 264
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Hate",
+            "Normal",
+            "Offensive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              501,
+              132,
+              69
+            ],
+            [
+              102,
+              377,
+              56
+            ],
+            [
+              46,
+              56,
+              162
+            ]
+          ]
+        }
+      },
+      "test_macro_f1_95ci": [
+        0.6478,
+        0.6971
+      ],
+      "latency": {
+        "median_ms": 6.92,
+        "p95_ms": 16.9,
+        "texts": 200
+      },
+      "test_slices": {
+        "code_switching": {
+          "code_switched": {
+            "rows": 211,
+            "accuracy": 0.5924,
+            "macro_f1": 0.5589
+          },
+          "single_language": {
+            "rows": 1290,
+            "accuracy": 0.7093,
+            "macro_f1": 0.688
+          }
+        },
+        "negation_pattern": {
+          "present": {
+            "rows": 342,
+            "accuracy": 0.6608,
+            "macro_f1": 0.6507
+          },
+          "absent": {
+            "rows": 1159,
+            "accuracy": 0.7023,
+            "macro_f1": 0.6774
+          }
+        },
+        "unseen_word_rate": {
+          "0-10%": {
+            "rows": 299,
+            "accuracy": 0.7358,
+            "macro_f1": 0.7242
+          },
+          "10-30%": {
+            "rows": 916,
+            "accuracy": 0.6769,
+            "macro_f1": 0.6518
+          },
+          "over_30%": {
+            "rows": 286,
+            "accuracy": 0.6993,
+            "macro_f1": 0.6718
+          }
+        },
+        "length_in_words": {
+          "up_to_14": {
+            "rows": 527,
+            "accuracy": 0.685,
+            "macro_f1": 0.6774
+          },
+          "up_to_21": {
+            "rows": 526,
+            "accuracy": 0.6787,
+            "macro_f1": 0.6553
+          },
+          "over_21": {
+            "rows": 448,
+            "accuracy": 0.7188,
+            "macro_f1": 0.6609
+          }
+        },
+        "mean_unseen_word_rate": {
+          "correct": 0.1988,
+          "wrong": 0.2074
+        }
+      }
+    },
+    "linear_svm": {
+      "selected_C": 0.1,
+      "validation_macro_f1_by_C": {
+        "0.1": 0.705,
+        "0.3": 0.6924,
+        "1.0": 0.6711,
+        "3.0": 0.6586,
+        "10.0": 0.6471
+      },
+      "search_seconds": 29.8,
+      "validation": {
+        "rows": 1499,
+        "accuracy": 0.7252,
+        "macro_f1": 0.705,
+        "weighted_f1": 0.7249,
+        "per_class": {
+          "Hate": {
+            "precision": 0.7665,
+            "recall": 0.7688,
+            "f1": 0.7676,
+            "support": 679
+          },
+          "Normal": {
+            "precision": 0.7198,
+            "recall": 0.7264,
+            "f1": 0.7231,
+            "support": 541
+          },
+          "Offensive": {
+            "precision": 0.6324,
+            "recall": 0.6165,
+            "f1": 0.6243,
+            "support": 279
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Hate",
+            "Normal",
+            "Offensive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              522,
+              98,
+              59
+            ],
+            [
+              107,
+              393,
+              41
+            ],
+            [
+              52,
+              55,
+              172
+            ]
+          ]
+        }
+      },
+      "test": {
+        "rows": 1501,
+        "accuracy": 0.6975,
+        "macro_f1": 0.6716,
+        "weighted_f1": 0.6975,
+        "per_class": {
+          "Hate": {
+            "precision": 0.7633,
+            "recall": 0.735,
+            "f1": 0.7489,
+            "support": 702
+          },
+          "Normal": {
+            "precision": 0.6661,
+            "recall": 0.7159,
+            "f1": 0.6901,
+            "support": 535
+          },
+          "Offensive": {
+            "precision": 0.592,
+            "recall": 0.5606,
+            "f1": 0.5759,
+            "support": 264
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Hate",
+            "Normal",
+            "Offensive"
+          ],
+          "rows_true_columns_predicted": [
+            [
+              516,
+              126,
+              60
+            ],
+            [
+              110,
+              383,
+              42
+            ],
+            [
+              50,
+              66,
+              148
+            ]
+          ]
+        }
+      },
+      "test_macro_f1_95ci": [
+        0.6473,
+        0.6978
+      ],
+      "latency": {
+        "median_ms": 2.83,
+        "p95_ms": 4.95,
+        "texts": 200
+      },
+      "test_slices": {
+        "code_switching": {
+          "code_switched": {
+            "rows": 211,
+            "accuracy": 0.6066,
+            "macro_f1": 0.5654
+          },
+          "single_language": {
+            "rows": 1290,
+            "accuracy": 0.7124,
+            "macro_f1": 0.6871
+          }
+        },
+        "negation_pattern": {
+          "present": {
+            "rows": 342,
+            "accuracy": 0.6637,
+            "macro_f1": 0.6539
+          },
+          "absent": {
+            "rows": 1159,
+            "accuracy": 0.7075,
+            "macro_f1": 0.6758
+          }
+        },
+        "unseen_word_rate": {
+          "0-10%": {
+            "rows": 299,
+            "accuracy": 0.7425,
+            "macro_f1": 0.7312
+          },
+          "10-30%": {
+            "rows": 916,
+            "accuracy": 0.6856,
+            "macro_f1": 0.6551
+          },
+          "over_30%": {
+            "rows": 286,
+            "accuracy": 0.6888,
+            "macro_f1": 0.65
+          }
+        },
+        "length_in_words": {
+          "up_to_14": {
+            "rows": 527,
+            "accuracy": 0.6926,
+            "macro_f1": 0.6833
+          },
+          "up_to_21": {
+            "rows": 526,
+            "accuracy": 0.6977,
+            "macro_f1": 0.6696
+          },
+          "over_21": {
+            "rows": 448,
+            "accuracy": 0.7031,
+            "macro_f1": 0.6241
+          }
+        },
+        "mean_unseen_word_rate": {
+          "correct": 0.1989,
+          "wrong": 0.2074
+        }
+      }
+    }
+  }
+}

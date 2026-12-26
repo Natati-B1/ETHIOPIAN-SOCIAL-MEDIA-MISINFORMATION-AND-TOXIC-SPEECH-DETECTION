@@ -1,0 +1,211 @@
+{
+  "dataset": "sentiment_afaan_oromoo",
+  "run_id": "v1",
+  "status": "fine-tuned and evaluated",
+  "finished_utc": "2026-12-24T17:50:48+00:00",
+  "source": "AfriSenti, masakhane/afrisenti (orm dev and test files, re-split), revision eb42667d",
+  "license": "Card metadata says CC BY-NC-SA 2.0; card text says CC BY 4.0. The stricter non-commercial terms are followed.",
+  "config": {
+    "dataset": "sentiment_afaan_oromoo",
+    "model": "artifacts/pretrained/afriberta_small",
+    "run_id": "v1",
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "gradient_accumulation": 1,
+    "max_length": 96,
+    "seed": 42,
+    "lora": false
+  },
+  "rows": {
+    "train": 1344,
+    "validation": 288,
+    "test": 288
+  },
+  "trainable_parameters": 83106051,
+  "training_seconds": 1640.2,
+  "epochs_completed": 5.0,
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.16.0+cpu",
+    "transformers": "5.27.1",
+    "device": "cpu"
+  },
+  "validation": {
+    "rows": 288,
+    "accuracy": 0.4722,
+    "macro_f1": 0.4682,
+    "weighted_f1": 0.475,
+    "per_class": {
+      "Negative": {
+        "precision": 0.4434,
+        "recall": 0.5054,
+        "f1": 0.4724,
+        "support": 93
+      },
+      "Neutral": {
+        "precision": 0.5789,
+        "recall": 0.4472,
+        "f1": 0.5046,
+        "support": 123
+      },
+      "Positive": {
+        "precision": 0.3908,
+        "recall": 0.4722,
+        "f1": 0.4277,
+        "support": 72
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          47,
+          21,
+          25
+        ],
+        [
+          40,
+          55,
+          28
+        ],
+        [
+          19,
+          19,
+          34
+        ]
+      ]
+    }
+  },
+  "test": {
+    "rows": 288,
+    "accuracy": 0.4444,
+    "macro_f1": 0.4456,
+    "weighted_f1": 0.44,
+    "per_class": {
+      "Negative": {
+        "precision": 0.4839,
+        "recall": 0.4839,
+        "f1": 0.4839,
+        "support": 93
+      },
+      "Neutral": {
+        "precision": 0.5128,
+        "recall": 0.3252,
+        "f1": 0.398,
+        "support": 123
+      },
+      "Positive": {
+        "precision": 0.3675,
+        "recall": 0.5972,
+        "f1": 0.455,
+        "support": 72
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          45,
+          24,
+          24
+        ],
+        [
+          33,
+          40,
+          50
+        ],
+        [
+          15,
+          14,
+          43
+        ]
+      ]
+    }
+  },
+  "test_macro_f1_95ci": [
+    0.3929,
+    0.5005
+  ],
+  "latency": {
+    "median_ms": 36.67,
+    "p95_ms": 61.96,
+    "texts": 200
+  },
+  "test_slices": {
+    "code_switching": {
+      "code_switched": {
+        "rows": 4,
+        "accuracy": 0.5,
+        "macro_f1": null,
+        "warning": "fewer than 100 rows; treat as indicative only"
+      },
+      "single_language": {
+        "rows": 284,
+        "accuracy": 0.4437,
+        "macro_f1": 0.4445
+      }
+    },
+    "negation_pattern": {
+      "present": {
+        "rows": 123,
+        "accuracy": 0.4715,
+        "macro_f1": 0.4589
+      },
+      "absent": {
+        "rows": 165,
+        "accuracy": 0.4242,
+        "macro_f1": 0.4219
+      }
+    },
+    "unseen_word_rate": {
+      "0-10%": {
+        "rows": 36,
+        "accuracy": 0.4444,
+        "macro_f1": 0.4156,
+        "warning": "fewer than 100 rows; treat as indicative only"
+      },
+      "10-30%": {
+        "rows": 138,
+        "accuracy": 0.3986,
+        "macro_f1": 0.3985
+      },
+      "over_30%": {
+        "rows": 114,
+        "accuracy": 0.5,
+        "macro_f1": 0.4944
+      }
+    },
+    "length_in_words": {
+      "up_to_14": {
+        "rows": 103,
+        "accuracy": 0.4757,
+        "macro_f1": 0.4643
+      },
+      "up_to_29": {
+        "rows": 97,
+        "accuracy": 0.4021,
+        "macro_f1": 0.4011,
+        "warning": "fewer than 100 rows; treat as indicative only"
+      },
+      "over_29": {
+        "rows": 88,
+        "accuracy": 0.4545,
+        "macro_f1": 0.4284,
+        "warning": "fewer than 100 rows; treat as indicative only"
+      }
+    },
+    "mean_unseen_word_rate": {
+      "correct": 0.2834,
+      "wrong": 0.2683
+    }
+  }
+}
